@@ -129,7 +129,7 @@ button {
   margin-bottom: 10px;
 }
 
-.brand-row h1 {
+.brand-row .brand-name {
   margin: 0;
   font-size: 28px;
   line-height: 1;
@@ -1083,7 +1083,7 @@ kbd {
     margin-bottom: 7px;
   }
 
-  .brand-row h1 {
+  .brand-row .brand-name {
     font-size: 26px;
   }
 
@@ -1251,7 +1251,7 @@ kbd {
     margin-bottom: 6px;
   }
 
-  .brand-row h1 {
+  .brand-row .brand-name {
     font-size: 22px;
   }
 
