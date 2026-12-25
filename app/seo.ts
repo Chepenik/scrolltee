@@ -1,8 +1,8 @@
 export const SITE_URL = "https://scrolltee.vercel.app";
 export const SITE_NAME = "Scroll Tee";
-export const SITE_DEFAULT_TITLE = "Scroll Tee";
+export const SITE_DEFAULT_TITLE = "Scroll Tee | Free Browser Golf Game You Play by Scrolling";
 export const SITE_DESCRIPTION =
-  "Play Scroll Tee, a free arcade golf game built for browser controls, mouse-wheel swings, and quick mobile rounds.";
+  "Free arcade golf in your browser. Scroll down to pull back, scroll up fast to swing. 18 holes, 1 to 4 local players, nothing to install.";
 
 export const SITE_KEYWORDS = [
   "Scroll Tee",

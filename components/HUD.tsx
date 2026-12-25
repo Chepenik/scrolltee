@@ -140,7 +140,7 @@ export function HUD({
       <div className="top-rail">
         <section className="panel score-card" aria-label="Scoreboard">
           <div className="brand-row">
-            <h1>Scroll Tee</h1>
+            <strong className="brand-name">Scroll Tee</strong>
             <span>
               HOLE {hud.holeNumber}/{hud.holeCount}
             </span>
